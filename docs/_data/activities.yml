@@ -2,6 +2,7 @@
 # A category with an empty list (`list: []`) still shows its heading, with a short placeholder line.
 # Per entry: `title`, `summary`, and optionally `org` (the line under the title), `when` (the period,
 # written as it should read) and `role` (a badge).
+# To put a button under an entry, add `button` with `label` and `url` (it opens in a new tab).
 # To turn part of a summary into a bold link, add `link` with `text` (copied exactly from the summary) and `url`.
 # A key ending in _ko is the Korean text for the same line (category_ko, title_ko, org_ko, when_ko,
 # summary_ko, role_ko). Leave it out and the English text is shown in both languages. The `text` of a `link`
@@ -39,3 +40,19 @@
       link:
         text: "IEEE International Conference on Metaverse Computing, Networking and Applications (Nov 6-10, 2026 · Xi'an, China)"
         url: https://www.metacomm.org/2026/
+
+- category: CVE
+  list:
+    - title: CVE-2026-96102
+      org: Windows TCP/IP
+      summary: Elevation of Privilege via Heap-based Buffer Overflow
+      button:
+        label: MSRC Advisory
+        label_ko: MSRC 권고문
+        url: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-96102
+    - title: CVE-2026-XXXXXX
+      summary: Coming Soon
+      summary_ko: 공개 예정
+    - title: CVE-2026-XXXXXX
+      summary: Coming Soon
+      summary_ko: 공개 예정

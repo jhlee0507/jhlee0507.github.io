@@ -253,6 +253,12 @@ h2,.sec-head h1{margin:0;font-size:clamp(1.75rem,3.2vw,2.5rem);line-height:1.15;
 .proj .body .ref{font-weight:700;color:inherit;text-decoration-color:var(--rule-hi);text-decoration-thickness:1px}
 .proj .body .ref:hover{color:var(--accent);text-decoration-color:var(--accent)}
 .proj .role{display:inline-block;margin-top:.9rem;padding:.25rem .7rem;border:1px solid var(--accent-line);border-radius:999px;font-family:var(--mono);font-size:.75rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--accent)}
+/* a button under an entry, to an outside page (a CVE's advisory) */
+.proj .btn{display:inline-flex;align-items:center;gap:.5rem;min-height:2.75rem;margin-top:1rem;padding:.5rem 1.1rem;border:1px solid var(--accent-line);border-radius:999px;background-color:var(--tint);font-family:var(--mono);font-size:.875rem;font-weight:600;letter-spacing:.02em;color:var(--accent);text-decoration:none;transition:background-color .15s ease,color .15s ease,border-color .15s ease}
+.proj .btn svg{flex:none;width:1rem;height:1rem;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+@media (hover:hover){.proj .btn:hover{color:#fff;background-color:var(--blue);border-color:var(--blue)}}
+.proj .btn:active{color:#fff;background-color:var(--blue);border-color:var(--blue)}
+.proj .btn:focus-visible{outline-offset:3px}
 
 /* the cards of the Contact page: frosted glass, see-through and lit along the top edge */
 .reach a{
