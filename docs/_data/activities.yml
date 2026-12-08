@@ -50,9 +50,17 @@
         label: MSRC Advisory
         label_ko: MSRC 권고문
         url: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-96102
-    - title: CVE-2026-XXXXXX
-      summary: Coming Soon
-      summary_ko: 공개 예정
-    - title: CVE-2026-XXXXXX
-      summary: Coming Soon
-      summary_ko: 공개 예정
+    - title: CVE-2026-125501
+      org: Windows TCP/IP
+      summary: Out-of-bounds Read
+      button:
+        label: MSRC Advisory
+        label_ko: MSRC 권고문
+        url: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125501
+    - title: CVE-2026-125527
+      org: Windows Win32k
+      summary: Elevation of Privilege via Heap-based Buffer Overflow
+      button:
+        label: MSRC Advisory
+        label_ko: MSRC 권고문
+        url: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125527
