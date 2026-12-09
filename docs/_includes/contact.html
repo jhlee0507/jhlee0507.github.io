@@ -10,7 +10,7 @@
     {%- if item.text %}
     <li><a href="mailto:{{ item.text | escape }}" aria-label="{{ item.name | escape }}: {{ item.text | escape }}" title="{{ item.text | escape }}">{% include icon-mail.html %}</a></li>
     {%- else %}
-    <li><a href="{{ item.url | escape }}" rel="me noopener" target="_blank" aria-label="{{ item.name | escape }}" title="{{ item.name | escape }}">{% if item.icon == 'x' %}{% include icon-x.html %}{% elsif item.icon == 'github' %}{% include icon-github.html %}{% else %}{{ item.name | escape }}{% endif %}</a></li>
+    <li><a href="{{ item.url | escape }}" rel="me noopener" target="_blank" aria-label="{{ item.name | escape }}" title="{{ item.name | escape }}">{% if item.icon == 'x' %}{% include icon-x.html %}{% elsif item.icon == 'github' %}{% include icon-github.html %}{% elsif item.icon == 'linkedin' %}{% include icon-linkedin.html %}{% else %}{{ item.name | escape }}{% endif %}</a></li>
     {%- endif %}
     {%- endfor %}
   </ul>

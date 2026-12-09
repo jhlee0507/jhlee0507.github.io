@@ -14,7 +14,7 @@ intro_ko: []
 description: >-
   r3con is a vulnerability researcher and Sejong University undergraduate working on Windows kernel drivers.
   WhiteHat School 4th cohort.
-# The Contact page: one card per entry, showing its logo and beside it the `handle`. `icon` is x or github;
+# The Contact page: one card per entry, showing its logo and beside it the `handle`. `icon` is x, github or linkedin;
 # `name` is what a screen reader says before the handle.
 # The email is written under `text` with no `url`: its card shows the address and opens a new message.
 contact:
@@ -26,6 +26,10 @@ contact:
     url: https://github.com/jhlee0507
     handle: jhlee0507
     icon: github
+  - name: LinkedIn
+    url: https://www.linkedin.com/in/junghwan-lee-r3con/
+    handle: junghwan-lee-r3con
+    icon: linkedin
   - name: Email
     text: tommy0507@sju.ac.kr
 
