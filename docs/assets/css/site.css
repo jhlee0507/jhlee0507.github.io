@@ -156,7 +156,7 @@ html[data-theme="dark"] .theme-btn .moon{display:none}
   letter-spacing:-.04em;
   color:var(--ink);
 }
-/* under the name, on one line: the handle, a dot, the tagline. If it has to wrap, it breaks at the dot */
+/* under the name: the handle */
 .hero .lede{
   margin:1rem 0 0;
   font-size:clamp(1.0625rem,4.7vw,1.5625rem);
@@ -166,8 +166,6 @@ html[data-theme="dark"] .theme-btn .moon{display:none}
   color:var(--ink);
 }
 .hero .alias{font-family:var(--mono);font-weight:600;letter-spacing:-.03em;color:var(--ink-2)}
-.hero .dot{color:var(--muted)}
-.hero .tag{white-space:nowrap}
 /* the short introduction on the main page, a size under the tagline */
 .hero .intro{margin:1rem 0 0;max-width:38rem;font-size:1.0625rem;line-height:1.6;color:var(--ink-2)}
 .hero .intro p{margin:0}
